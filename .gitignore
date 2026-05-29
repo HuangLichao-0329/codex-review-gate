@@ -1,0 +1,11 @@
+# Codex Review Gate — 项目级忽略
+
+# 开关标记文件（用户运行时状态，不应入库）
+.codex_review_mode
+
+# VS Code 扩展打包产物
+vscode-extension/*.vsix
+
+# 系统文件
+.DS_Store
+Thumbs.db

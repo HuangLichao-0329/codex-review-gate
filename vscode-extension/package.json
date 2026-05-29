@@ -1,0 +1,23 @@
+{
+    "name": "codex-review-toggle",
+    "displayName": "Codex Review Toggle",
+    "description": "Status bar toggle for Codex Review Mode — click to switch ON/OFF",
+    "version": "1.0.0",
+    "publisher": "local",
+    "engines": {
+        "vscode": "^1.74.0"
+    },
+    "categories": ["Other"],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "codexReview.toggle",
+                "title": "Toggle Codex Review Mode"
+            }
+        ]
+    }
+}
